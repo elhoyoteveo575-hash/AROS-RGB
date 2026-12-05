@@ -1,0 +1,6 @@
+{
+  "appId": "com.aros.rgb",
+  "appName": "AROS RGB",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#090b14" }
+}
